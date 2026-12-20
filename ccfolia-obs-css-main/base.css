@@ -65,8 +65,8 @@ div[style^="transform: translate"] > div[style^="transform: scale"] > div:not([d
     visibility: var(--obs-markers, hidden) !important;
 }
 
-/* スクリーンパネル：自動生成クラスに依存。 */
-.sc-iuhWPH,
-.sc-iuhWPH * {
+/* スクリーンパネル：CCFOLIA 1.38.3 */
+.sc-hcupWT,
+.sc-hcupWT * {
     visibility: var(--obs-screens, hidden) !important;
 }
