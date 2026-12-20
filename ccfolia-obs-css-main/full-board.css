@@ -1,11 +1,10 @@
-/* CCFOLIA OBS — 盤面表示 */
-
+/* CCFOLIA OBS — 必要な盤面要素だけ表示 */
 @import url("./base.css");
 
 :root {
-    --obs-background: visible;
+    --obs-background: hidden;
     --obs-foreground: visible;
     --obs-characters: visible;
-    --obs-markers: visible;
+    --obs-markers: hidden;
     --obs-screens: visible;
 }
