@@ -39,7 +39,7 @@ div[tabindex="0"][style^="right:"] {
 /* 以下が更新時の主な修正箇所。CCFOLIA 1.36.4の提供HTMLに基づく。 */
 
 /* 背景：盤面の外側にある背景画像。自動生成クラスに依存。 */
-.sc-bKoKAZ {
+.sc-cxWQhi {
     visibility: var(--obs-background, hidden) !important;
 }
 
