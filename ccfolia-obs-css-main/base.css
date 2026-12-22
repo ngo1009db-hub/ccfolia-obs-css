@@ -71,8 +71,8 @@ div[style^="transform: translate"] > div[style^="transform: scale"] > div:not([d
     visibility: var(--obs-screens, hidden) !important;
 }
 
-/* マーカーパネル：aria-labelに文章があるもの */
+/* マーカーパネル：表示テスト */
 .sc-hcupWT[aria-label]:not([aria-label=""]),
 .sc-hcupWT[aria-label]:not([aria-label=""]) * {
-    visibility: var(--obs-markers, hidden) !important;
+    visibility: visible !important;
 }
