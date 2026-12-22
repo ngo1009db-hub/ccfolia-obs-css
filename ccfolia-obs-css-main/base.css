@@ -72,7 +72,7 @@ div[style^="transform: translate"] > div[style^="transform: scale"] > div:not([d
 }
 
 /* マーカーパネル：表示テスト */
-.sc-hcupWT[aria-label]:not([aria-label=""]),
-.sc-hcupWT[aria-label]:not([aria-label=""]) * {
+[data-field-object] .sc-hcupWT,
+[data-field-object] .sc-hcupWT * {
     visibility: visible !important;
 }
