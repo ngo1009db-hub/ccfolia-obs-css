@@ -2,9 +2,9 @@
 @import url("./base.css");
 
 :root {
-    --obs-background: hidden;
+    --obs-background: visible;
     --obs-foreground: visible;
     --obs-characters: visible;
-    --obs-markers: hidden;
+    --obs-markers: visible;
     --obs-screens: visible;
 }
