@@ -71,34 +71,3 @@ div[style^="transform: translate"] > div[style^="transform: scale"] > div:not([d
     visibility: var(--obs-screens, hidden) !important;
 }
 
-/* ==================================================
-   マーカーパネル：表示テスト
-   ================================================== */
-
-/* テスト1：aria-labelがある要素 */
-.sc-hcupWT[aria-label]:not([aria-label=""]),
-.sc-hcupWT[aria-label]:not([aria-label=""]) * {
-    visibility: visible !important;
-}
-
-/* テスト2：data-field-object内の要素 */
-[data-field-object] .sc-hcupWT,
-[data-field-object] .sc-hcupWT * {
-    visibility: visible !important;
-}
-
-/* テスト3：マーカー外側の強制表示 */
-[data-field-object] {
-    display: block !important;
-    opacity: 1 !important;
-    visibility: visible !important;
-    outline: 3px solid red !important;
-    background: rgba(255, 0, 0, 0.2) !important;
-}
-
-/* テスト4：マーカー本体の強制表示 */
-[data-field-object] .sc-hcupWT {
-    display: block !important;
-    opacity: 1 !important;
-    visibility: visible !important;
-}
