@@ -71,8 +71,11 @@ div[style^="transform: translate"] > div[style^="transform: scale"] > div:not([d
     visibility: var(--obs-screens, hidden) !important;
 }
 
-/* マーカーパネル：表示テスト */
-[data-field-object] .sc-hcupWT,
-[data-field-object] .sc-hcupWT * {
+/* マーカー外側の表示テスト */
+[data-field-object] {
+    visibility: visible !important;
+}
+
+[data-field-object] * {
     visibility: visible !important;
 }
