@@ -69,10 +69,12 @@ div[style^="transform: translate"] > div[style^="transform: scale"] > div:not([d
    マーカーパネル：画像・テキスト両対応
    ================================================== */
 
-/* テキストマーカー */
+/* テキストマーカー：強制表示テスト */
 [data-field-object] .sc-hcupWT[aria-label]:not([aria-label=""]),
 [data-field-object] .sc-hcupWT[aria-label]:not([aria-label=""]) * {
-    visibility: var(--obs-markers, hidden) !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    display: block !important;
 }
 
 /* 画像マーカー */
