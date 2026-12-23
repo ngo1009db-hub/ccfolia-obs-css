@@ -75,8 +75,10 @@ div[style^="transform: translate"] > div[style^="transform: scale"] > div:not([d
     visibility: var(--obs-markers, hidden) !important;
 }
 
-/* 画像マーカー */
+/* 画像マーカー：強制表示テスト */
 [data-field-object] .sc-haTinS,
 [data-field-object] .sc-haTinS * {
-    visibility: var(--obs-markers, hidden) !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    display: block !important;
 }
