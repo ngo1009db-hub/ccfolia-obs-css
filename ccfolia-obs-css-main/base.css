@@ -71,10 +71,18 @@ div[style^="transform: translate"] > div[style^="transform: scale"] > div:not([d
     visibility: var(--obs-screens, hidden) !important;
 }
 
-/* マーカーパネル：強制表示テスト */
+/* ==================================================
+   マーカーパネル：画像・テキスト両対応
+   ================================================== */
+
+/* テキストマーカー */
+[data-field-object] .sc-hcupWT[aria-label]:not([aria-label=""]),
+[data-field-object] .sc-hcupWT[aria-label]:not([aria-label=""]) * {
+    visibility: var(--obs-markers, hidden) !important;
+}
+
+/* 画像マーカー */
 [data-field-object] .sc-haTinS,
-[data-field-object] .sc-haTinS img {
-    visibility: visible !important;
-    opacity: 1 !important;
-    display: block !important;
+[data-field-object] .sc-haTinS * {
+    visibility: var(--obs-markers, hidden) !important;
 }
