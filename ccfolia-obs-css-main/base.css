@@ -59,12 +59,6 @@ div[style^="transform: translate"] > div[style^="transform: scale"] > div:not([d
     visibility: var(--obs-characters, hidden) !important;
 }
 
-/* マーカーパネル：自動生成クラスに依存。 */
-.sc-ezjsFQ,
-.sc-ezjsFQ * {
-    visibility: var(--obs-markers, hidden) !important;
-}
-
 /* スクリーンパネル：CCFOLIA 1.38.3 */
 .sc-hcupWT,
 .sc-hcupWT * {
