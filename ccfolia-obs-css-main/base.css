@@ -71,3 +71,8 @@ div[style^="transform: translate"] > div[style^="transform: scale"] > div:not([d
     visibility: var(--obs-screens, hidden) !important;
 }
 
+/* マーカーパネル：CCFOLIA新クラス */
+[data-field-object] .sc-haTinS,
+[data-field-object] .sc-haTinS * {
+    visibility: var(--obs-markers, hidden) !important;
+}
